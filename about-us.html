@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="preload" href="https://fonts.googleapis.com">
+    <link rel="preload" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/image/logo.png">
+    <title>DFS</title>
+
+</head>
+
+<body>
+    <div
+        class="loaderlodging bg-white position-fixed w-100 bg-white d-flex flex-column align-items-center justify-content-center overflow-hidden">
+        <img class="img-fluid img-lg-h150 mb-4" src="assets/image/logo-footer.png" alt="erorr">
+        <h4 class="text-center text-white font-weight-bold mb-4 w-100">
+            شركة الحدود المميزة لأجهزة السلامة ذ.م.م
+        </h4>
+        <div class="d-flex justify-content-center text-center">
+            <span class="loader"></span>
+        </div>
+    </div>
+    <!-- start header  -->
+    <header class="position-relative" style="background-color: var(--sodark);">
+        <div class="container">
+            <div class="content-header">
+                <div class="logo">
+                    <a href="index.html"><img src="assets/image/logo.png" alt=""></a>
+                </div>
+                <div class="bars" onclick="myFunction(this)">
+                    <div class="bar1"></div>
+                    <div class="bar2"></div>
+                    <div class="bar3"></div>
+                </div>
+                <div class=" phone-menu">
+                    <ul>
+                        <li><a href="">الرئيسية</a></li>
+                        <li class="active"><a href="">عن الشركة</a></li>
+                        <li><a href="products.html">منتجاتنا</a></li>
+                        <li><a href="contact-us.html">اتصل بنا</a></li>
+                        <div class="price d-lg-none d-md-block d-sm-block w-100 px-5 py-3">
+                            <button
+                                class="btn btn-light rounded-pill text-primary font-weight-normal d-lg-none w-100   font-weight-bold  ">طلب
+                                عرض السعر</button>
+                        </div>
+                    </ul>
+                </div>
+                <div class="price">
+                    <a href="form.html" class="btn btn-light rounded-pill text-primary font-weight-normal font-weight-bold ">طلب عرض
+                        السعر</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- end header  -->
+    <div class="bg-body">
+        <img src="assets/image/bg-body.png" alt="">
+    </div>
+    <!-- /////////////////////////////////////////// -->
+
+    <!-- start news  -->
+    <section class="about-us my-5" data-aos="fade-up" data-aos-duration="1500" data-aos-once="true">
+        <div class="container">
+            <div class="title text-left my-1 my-sm-2 ">
+                <h4 class="text-primary font-weight-bold "><a href="index.html" class="text-dark">الرئيسية</a> / <a
+                href="about-us.html" class="text-dark">من نحن</a>
+                </h4>
+                </div>
+                <div class="title text-center my-5 my-sm-3 ">
+                    <h1 class="text-primary font-weight-bold font-15">من نحن</h1>
+                  </div>
+            <div class=" row row-cols-lg-2 row-cols-md-2 row-cols-sm-1">
+                <div class="col">
+                    <h1 class="text-primary h-50-px "><span class="auto"></span></h1>
+                    <p>نحن نفخر بأنفسنا على أننا شركة رائدة في مجال أنظمة الإنذار والإطفاء، ونقدم خدماتنا للعملاء في
+                        جميع مناطق
+                        المملكة. نحن ملتزمون بتقديم منتجات مبتكرة تساعد في تحسين أمان وكفاءة العالم من خلال العمل بسلاسة
+                        وذكاء.
+                        فريقنا العالمي من خلال تقديم منتجات وخدمات متقدمة وحلول مبتكرة تساهم في زيادة كفاءة الطاقة
+                        وتقليل تكاليف
+                        التشغيل للمباني.</p>
+                        <div class="emergency-call">
+                            <div><img src="assets/image/icon-who-us.png" alt=""></div>
+                            <div>
+                                <h4 >جاهزون علي مدار 24 ساعه</h4>
+                                <h3  
+                                >للطواري علي: <span class="text-primary">00966541474609</span></h3>
+                            </div>
+                        </div>
+                </div>
+                <div class="col">
+                    <img src="assets/image/page-who-us.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section my-5 py-5" data-aos="fade-up" data-aos-duration="1500" data-aos-once="true">
+        <div class="container">
+            <div class="row row-cols-lg-2 row-cols-md-2 row-cols-sm-1">
+                <div class="col">
+                    <ul class="nav nav-tabs row row-cols-lg-3 row-cols-md-3 row-cols-sm-1">
+                        <li class="col nav-item">
+                            <a class="nav-link active" data-toggle="tab" href="#home">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72"
+                                    fill="none">
+                                    <g clip-path="url(#clip0_193_1042)">
+                                        <path
+                                            d="M5.625 22.7812H2.25C1.16269 22.7812 0.28125 23.6627 0.28125 24.75C0.28125 25.8373 1.16269 26.7188 2.25 26.7188H5.625C6.71231 26.7188 7.59375 25.8373 7.59375 24.75C7.59375 23.6627 6.71231 22.7812 5.625 22.7812Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M69.75 22.7812H66.375C65.2877 22.7812 64.4062 23.6627 64.4062 24.75C64.4062 25.8373 65.2877 26.7188 66.375 26.7188H69.75C70.8373 26.7188 71.7188 25.8373 71.7188 24.75C71.7188 23.6627 70.8373 22.7812 69.75 22.7812Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M64.2419 6.1684L61.3192 7.8559C60.3776 8.39955 60.055 9.6036 60.5986 10.5452C61.1423 11.4868 62.3463 11.8094 63.2879 11.2658L66.2107 9.57827C67.1523 9.03462 67.4749 7.83057 66.9313 6.88896C66.3876 5.94735 65.1836 5.62474 64.2419 6.1684Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M8.70972 38.2309L5.78697 39.9184C4.84536 40.4621 4.52275 41.6661 5.06641 42.6077C5.61006 43.5493 6.81411 43.8719 7.75572 43.3283L10.6785 41.6408C11.6201 41.0971 11.9427 39.8931 11.399 38.9515C10.8554 38.0098 9.65133 37.6872 8.70972 38.2309Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M7.75474 6.17075C6.81313 5.6271 5.60908 5.9497 5.06543 6.89131C4.52177 7.83293 4.84438 9.03697 5.78599 9.58063L8.70874 11.2681C9.65035 11.8118 10.8544 11.4892 11.3981 10.5476C11.9417 9.60595 11.6191 8.40191 10.6775 7.85825L7.75474 6.17075Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M63.2899 38.2353C62.3483 37.6916 61.1442 38.0142 60.6006 38.9558C60.0569 39.8974 60.3795 41.1015 61.3211 41.6451L64.2439 43.3326C65.1855 43.8763 66.3896 43.5537 66.9332 42.6121C67.4769 41.6705 67.1543 40.4664 66.2126 39.9228L63.2899 38.2353Z"
+                                            fill="#9A0304" />
+                                        <path d="M23.9062 53.7188H48.0938V59.625H23.9062V53.7188Z" fill="#9A0304" />
+                                        <path
+                                            d="M35.9996 71.7188C38.5164 71.7154 40.9696 70.9282 43.0184 69.4665C45.0672 68.0048 46.6098 65.9412 47.4319 63.5625H24.5674C25.3895 65.9412 26.9321 68.0048 28.9809 69.4665C31.0297 70.9282 33.4829 71.7154 35.9996 71.7188Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M23.625 59.625C23.1029 59.625 22.6021 59.8324 22.2329 60.2016C21.8637 60.5708 21.6563 61.0716 21.6562 61.5938C21.6563 62.1159 21.8637 62.6167 22.2329 62.9859C22.6021 63.3551 23.1029 63.5625 23.625 63.5625H24.5677C24.1297 62.2959 23.9062 60.9652 23.9062 59.625H23.625Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M48.3754 59.625H48.0941C48.0942 60.9652 47.8706 62.2959 47.4326 63.5625H48.3754C48.8975 63.5625 49.3983 63.3551 49.7675 62.9859C50.1367 62.6167 50.3441 62.1159 50.3441 61.5938C50.3441 61.0716 50.1367 60.5708 49.7675 60.2016C49.3983 59.8324 48.8975 59.625 48.3754 59.625Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M36 27.8438C37.7086 27.8438 39.0938 26.4586 39.0938 24.75C39.0938 23.0414 37.7086 21.6562 36 21.6562C34.2914 21.6562 32.9062 23.0414 32.9062 24.75C32.9062 26.4586 34.2914 27.8438 36 27.8438Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M28.9688 24.75C28.9709 22.8858 29.7124 21.0986 31.0305 19.7805C32.3487 18.4623 34.1359 17.7208 36.0001 17.7188C30.6597 17.7188 25.8751 22.4899 23.9131 24.75C25.8773 27.009 30.6631 31.7812 36.0001 31.7812C34.1359 31.7792 32.3487 31.0377 31.0305 29.7195C29.7124 28.4014 28.9709 26.6142 28.9688 24.75Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M36 17.7188C37.8648 17.7188 39.6532 18.4595 40.9718 19.7782C42.2905 21.0968 43.0312 22.8852 43.0312 24.75C43.0312 26.6148 42.2905 28.4032 40.9718 29.7218C39.6532 31.0405 37.8648 31.7812 36 31.7812C41.3404 31.7812 46.125 27.0101 48.087 24.75C46.125 22.4899 41.3404 17.7188 36 17.7188Z"
+                                            fill="#9A0304" />
+                                        <path
+                                            d="M36.0002 0.28125C29.5129 0.288694 23.2935 2.86903 18.7064 7.4562C14.1192 12.0434 11.5389 18.2628 11.5314 24.75C11.5174 28.5634 12.4031 32.3263 14.1166 35.7331C15.8302 39.1398 18.3232 42.0943 21.3932 44.3565C22.1819 44.9606 22.8195 45.7396 23.2556 46.6322C23.6918 47.5248 23.9146 48.5066 23.9064 49.5V49.7812H48.0939V49.5C48.0858 48.5066 48.3086 47.5248 48.7447 46.6322C49.1809 45.7396 49.8184 44.9606 50.6072 44.3565C53.6771 42.0943 56.1701 39.1398 57.8837 35.7331C59.5972 32.3263 60.483 28.5634 60.4689 24.75C60.4615 18.2628 57.8811 12.0434 53.294 7.4562C48.7068 2.86903 42.4874 0.288694 36.0002 0.28125ZM52.217 25.9088C51.9257 26.3093 44.9765 35.7188 36.0002 35.7188C27.0238 35.7188 20.0747 26.3093 19.7833 25.9088C19.5382 25.5721 19.4062 25.1664 19.4062 24.75C19.4062 24.3336 19.5382 23.9279 19.7833 23.5912C20.0747 23.1907 27.0238 13.7812 36.0002 13.7812C44.9765 13.7812 51.9257 23.1907 52.217 23.5912C52.4621 23.9279 52.5942 24.3336 52.5942 24.75C52.5942 25.1664 52.4621 25.5721 52.217 25.9088Z"
+                                            fill="#9A0304" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_193_1042">
+                                            <rect width="72" height="72" fill="white" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                <h4>الرؤية</h4>
+                            </a>
+                        </li>
+                        <li class="col nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#menu1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72"
+                                    fill="none">
+                                    <g clip-path="url(#clip0_193_1063)">
+                                        <path
+                                            d="M40.6126 26.9128C38.4466 25.8119 35.959 25.5197 33.5969 26.0886C31.2348 26.6576 29.153 28.0504 27.7259 30.0168C26.2987 31.9832 25.6197 34.3941 25.811 36.8162C26.0022 39.2384 27.0511 41.5129 28.7692 43.2309C30.4872 44.949 32.7617 45.9979 35.1838 46.1891C37.606 46.3803 40.0169 45.7013 41.9833 44.2742C43.9496 42.847 45.3425 40.7653 45.9114 38.4032C46.4804 36.0411 46.1881 33.5535 45.0872 31.3875L38.2374 38.2374C37.644 38.8307 36.8392 39.1641 36.0001 39.1641C35.1609 39.1641 34.3561 38.8307 33.7627 38.2374C33.1693 37.644 32.836 36.8392 32.836 36C32.836 35.1608 33.1693 34.356 33.7627 33.7627L40.6126 26.9128Z"
+                                            fill="white" />
+                                        <path
+                                            d="M45.7315 21.7969C42.186 19.3661 37.8604 18.3472 33.6027 18.9399C29.345 19.5325 25.4622 21.694 22.7153 25.0006C19.9684 28.3073 18.5556 32.5206 18.7537 36.8148C18.9518 41.109 20.7466 45.1743 23.7863 48.214C26.8259 51.2537 30.8913 53.0485 35.1855 53.2466C39.4796 53.4447 43.693 52.0318 46.9996 49.2849C50.3063 46.538 52.4677 42.6552 53.0604 38.3975C53.653 34.1398 52.6341 29.8143 50.2033 26.2688L46.6413 29.8308C48.1404 32.4162 48.6478 35.4586 48.0688 38.3906C47.4899 41.3225 45.8641 43.9437 43.4948 45.7652C41.1255 47.5867 38.1745 48.4841 35.1923 48.2901C32.21 48.096 29.4002 46.8237 27.287 44.7104C25.1738 42.5972 23.9015 39.7874 23.7074 36.8052C23.5133 33.8229 24.4107 30.8719 26.2322 28.5026C28.0537 26.1333 30.6749 24.5076 33.6069 23.9286C36.5388 23.3497 39.5812 23.8571 42.1666 25.3561L45.7315 21.7969Z"
+                                            fill="white" />
+                                        <path
+                                            d="M65.5231 22.8839C65.2749 23.1317 65.0114 23.3638 64.7341 23.5786C67.6123 30.2511 68.0745 37.7183 66.0409 44.6948C64.0074 51.6713 59.6055 57.7207 53.5929 61.8017C47.5803 65.8828 40.333 67.7401 33.0987 67.0542C25.8643 66.3682 19.0954 63.1817 13.9569 58.0433C8.81852 52.9049 5.63208 46.136 4.9461 38.9016C4.26011 31.6672 6.11749 24.42 10.1985 18.4074C14.2796 12.3947 20.329 7.99282 27.3055 5.95932C34.282 3.92581 41.7491 4.38792 48.4216 7.26611C48.6404 6.9896 48.8751 6.72618 49.1248 6.47721L51.9148 3.68862C44.2613 -0.0783764 35.5191 -1.00596 27.2455 1.07112C18.972 3.1482 11.7045 8.09503 6.73784 15.0303C1.77119 21.9656 -0.572065 30.4389 0.125553 38.9406C0.823171 47.4423 4.51635 55.4203 10.5471 61.4531C16.5819 67.4758 24.5576 71.1622 33.0552 71.8563C41.5527 72.5505 50.021 70.2074 56.9532 65.244C63.8854 60.2806 68.8319 53.0188 70.9125 44.7507C72.9932 36.4826 72.0731 27.7445 68.3159 20.0911L65.5231 22.8839Z"
+                                            fill="white" />
+                                        <path
+                                            d="M36 6.82033C19.9097 6.82033 6.82031 19.9097 6.82031 36C6.82031 52.0903 19.9097 65.1797 36 65.1797C52.0903 65.1797 65.1797 52.0903 65.1797 36C65.1838 32.1125 64.4067 28.2638 62.8945 24.6825C61.0666 25.5072 59.0112 25.6799 57.0712 25.1719L52.508 23.9695L51.7205 24.757C54.0759 28.0349 55.3408 31.9706 55.3359 36.007C55.3359 46.6692 46.6622 55.343 36 55.343C25.3378 55.343 16.6641 46.6622 16.6641 36C16.6641 25.3378 25.3378 16.6641 36 16.6641C40.0364 16.6592 43.9721 17.9241 47.25 20.2795L48.0375 19.492L46.8281 14.9288C46.3212 12.9884 46.4914 10.9332 47.3105 9.10267C43.731 7.59262 39.8849 6.81651 36 6.82033Z"
+                                            fill="white" />
+                                        <path
+                                            d="M48.8713 14.3916L50.3803 20.1277L35.2546 35.2547C35.151 35.3513 35.0679 35.4677 35.0102 35.5971C34.9526 35.7264 34.9216 35.8661 34.9191 36.0077C34.9166 36.1493 34.9427 36.29 34.9957 36.4213C35.0488 36.5527 35.1277 36.672 35.2279 36.7721C35.328 36.8723 35.4473 36.9512 35.5786 37.0043C35.71 37.0573 35.8506 37.0833 35.9922 37.0808C36.1339 37.0783 36.2735 37.0474 36.4029 36.9897C36.5323 36.9321 36.6487 36.8489 36.7453 36.7453L51.8723 21.6197L57.6084 23.1286C58.7376 23.4239 59.9244 23.419 61.0512 23.1144C62.1779 22.8098 63.2055 22.216 64.0321 21.3919L71.6906 13.7335C71.8219 13.6023 71.9163 13.4388 71.9642 13.2595C72.0122 13.0803 72.0119 12.8915 71.9636 12.7123C71.9152 12.5331 71.8204 12.3699 71.6888 12.2391C71.5572 12.1082 71.3933 12.0145 71.2138 11.9672L62.3545 9.63845L60.0328 0.786109C59.9855 0.606633 59.8917 0.442802 59.7609 0.311163C59.6301 0.179524 59.4668 0.0847375 59.2877 0.036376C59.1085 -0.0119855 58.9197 -0.0122095 58.7404 0.0357267C58.5611 0.0836629 58.3976 0.178062 58.2665 0.30939L50.6081 7.96783C49.7844 8.79473 49.191 9.82234 48.8864 10.949C48.5818 12.0756 48.5766 13.2623 48.8713 14.3916Z"
+                                            fill="white" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_193_1063">
+                                            <rect width="72" height="72" fill="white" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                <h4>الهدف</h4>
+                            </a>
+                        </li>
+                        <li class="col nav-item">
+                            <a class="nav-link" data-toggle="tab" href="#menu2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="72" height="69" viewBox="0 0 72 69"
+                                    fill="none">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M70.038 9.82818C72 13.6786 72 18.7191 72 28.8V33.0632C72 39.1442 72 42.1844 71.2728 44.6648C69.5477 50.5476 64.9476 55.1477 59.0648 56.8728C56.5844 57.6 53.5442 57.6 47.4631 57.6H45.4874L45.2531 57.6004C41.5804 57.6238 38.0023 58.7704 35.0001 60.8861L34.8092 61.0222L25.4105 67.7354C22.1886 70.0366 17.9547 66.713 19.4252 63.0371C20.4669 60.4328 18.549 57.6 15.7443 57.6H13.578C6.07907 57.6 0 51.521 0 44.0219V28.8C0 18.7191 0 13.6786 1.96188 9.82818C3.68759 6.44126 6.44126 3.68759 9.82818 1.96188C13.6786 0 18.7191 0 28.8 0H43.2C53.2811 0 58.3214 0 62.172 1.96188C65.5589 3.68759 68.3125 6.44126 70.038 9.82818ZM36 18.9C34.5088 18.9 33.3 20.1088 33.3 21.6C33.3 23.0912 34.5088 24.3 36 24.3H50.4C51.8911 24.3 53.1 23.0912 53.1 21.6C53.1 20.1088 51.8911 18.9 50.4 18.9H36ZM21.6 33.3C20.1088 33.3 18.9 34.5088 18.9 36C18.9 37.4911 20.1088 38.7 21.6 38.7H50.4C51.8911 38.7 53.1 37.4911 53.1 36C53.1 34.5088 51.8911 33.3 50.4 33.3H21.6Z"
+                                        fill="white" />
+                                </svg>
+                                <h4>الرسالة</h4>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <div class="tab-content">
+                        <div class="tab-pane active container" id="home">                    <h4>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد النص العربى،
+                            حيث يمكنك أن تولد مثل هذا النص أو  عدد الحروف التى يولدها
+                            التطبيق</h4></div>
+                        <div class="tab-pane container" id="menu1">           
+                            <h4>
+                            هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد الن أو العديد من النصوص الأخرى إضافة إلى زيادة عدد الحروف التى يولدها
+                            التطبيق</h4>
+                        </div>
+                        <div class="tab-pane container" id="menu2">             
+                            
+                            <h4>هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من مولد الن أو  عدد الحروف التى يولدها
+                            التطبيق</h4></div>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end news -->
+    <section class="about my-5" data-aos="fade-up" data-aos-duration="1500" data-aos-once="true">
+        <div class="container">
+            <div class="title text-center my-5 my-sm-3 ">
+                <h1 class="text-primary font-weight-bold font-15">الشهادات</h1>
+            </div>
+            <div class="autoplay3">
+                <div>
+                    <img src="assets/image/cer-1.png" alt="">
+                </div>
+                <div>
+                    <img src="assets/image/cer-2.png" alt="">
+                </div>
+                <div>
+                    <img src="assets/image/cer-3.png" alt="">
+                </div>
+                <div>
+                    <img src="assets/image/cer-1.png" alt="">
+                </div>
+                <div>
+                    <img src="assets/image/cer-2.png" alt="">
+                </div>
+                <div>
+                    <img src="assets/image/cer-3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ///////////////////////////////////////// -->
+    <!-- start footer -->
+    <footer data-aos="fade-up" data-aos-duration="1500" data-aos-once="true">
+        <div class="container">
+            <div class="float-footer">
+                <div class="row row-cols-lg-3 row-cols-md-2 row-cols-1">
+                    <div class="col">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h4>الخبر 2821 - 8561 الخبر الشمالية - 34426</h4>
+                    </div>
+                    <div class="col">
+                        <i class="fa-solid fa-message"></i>
+                        <div>
+                            <h4>info@frontierksa.com </h4>
+                            <h4>sales@frontierksa.com</h4>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <i class="fa-solid fa-phone"></i>
+                        <h4>00966541474609</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="row   py-5">
+                <div class="col col-lg-3 col-md-6 col-sm-12 logo ">
+                    <div class="logo"><a href="index.html"><img src="assets/image/logo-footer.png" alt=""></a></div>
+                    <div class="mt-5">
+                        <p class="mb-4">هذا النص هو مثال لنص يمكن أن يستبدل في نفس المساحة، لقد تم توليد هذا النص من
+                            مولد النص
+                            العربى،</p>
+                    </div>
+                    <ul class="d-flex flex-row">
+                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fab fa-x-twitter"></i></a></li>
+                        <li><a href="#"><i class="fab fa-tiktok"></i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col col-lg-2 col-md-6 col-sm-12 ">
+                    <h2>روابط سريعة</h2>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about-us.html">عنا</a></li>
+                        <li><a href="news.html">الأخبار</a></li>
+                        <li><a href="contact-us.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class=" col col-lg-3 col-md-6 col-sm-12 footer-new">
+                    <h2>روابط هامه</h2>
+                    <ul>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                <div class=" col col-lg-4 col-md-6 col-sm-12 search">
+                    <h2>اشترك في نشرتنا الإخبارية</h2>
+                    <div class="search-content">
+                        <input type="search" name="" placeholder="ادخل بريدك الالكتروني" id="">
+                        <button class="btn btn-primary rounded-pill px-4 py-2">
+                            اشتراك
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="end-footer ">
+            <!-- <p><a class="text-white d-block text-nowrap " href="https://www.elnooronline.net/" target="_blank">
+                    صنع بكل <img src="assets/image/love.png" class="px-2" alt=""> بواسطه <img
+                        class="elnoor img-fluid  ml-2" src="assets/image/elnooronline-white.svg" alt="">
+                </a></p> -->
+            <p> جميع الحقوق محفوظة © 2024 لموقع <span class="text-primary"> Direct Fire Solutions</span> </p>
+        </div>
+    </footer>
+    <button class="end btn btn-primary rounded-50 position-fixed bottom-30px left-30px">
+        <i class="fa-solid fa-arrow-up font-5"></i>
+    </button>
+    <!-- end footer  -->
+    <!-- //////////////////////////////////////////////// -->
+    <script src="assets/js/jquery-for-count.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script>
+        jQuery(document).ready(function ($) {
+            $('.counter').counterUp({
+                delay: 10,
+                time: 1500
+            });
+        });
+    </script>
+    <script src="assets/js/jquery-3.7.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/autotyping.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/slick-animation.min.js"></script>
+    <script src="assets/js/@splidejs/splide.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/@splidejs/splide-extension-auto-scroll/dist/js/splide-extension-auto-scroll.min.js"></script>
+    <script src="assets/js/javascript.js"></script>
+
+</body>
+
+</html>
