@@ -140,7 +140,10 @@ input:focus {
     transform: rotate(-360deg);
   }
 }
-
+.row{
+	width:100%;
+	margin:auto;
+}
 /* end basic */
 /* start header  */
 header {
